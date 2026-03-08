@@ -29,7 +29,7 @@ body {
   margin: 0;
   min-height: 100vh;
   color: var(--text);
-  font-family: "Changa", sans-serif;
+  font-family: "Tajawal", sans-serif;
   background:
     radial-gradient(circle at 10% 15%, rgba(255, 177, 27, 0.24), transparent 22%),
     radial-gradient(circle at 88% 18%, rgba(59, 183, 214, 0.22), transparent 18%),
@@ -125,7 +125,7 @@ img {
 .brand span {
   direction: ltr;
   color: var(--muted);
-  font-family: "Manrope", sans-serif;
+  font-family: "Cairo", sans-serif;
   font-size: 0.85rem;
 }
 
@@ -214,10 +214,8 @@ img {
 .eyebrow {
   margin: 0 0 12px;
   color: var(--pink);
-  font-family: "Manrope", sans-serif;
+  font-family: "Cairo", sans-serif;
   font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .hero h1,
@@ -264,7 +262,7 @@ img {
 }
 
 .hero-meta strong {
-  font-family: "Manrope", sans-serif;
+  font-family: "Cairo", sans-serif;
   font-weight: 800;
 }
 
@@ -432,7 +430,7 @@ img {
 
 .stats strong {
   margin-bottom: 6px;
-  font-family: "Manrope", sans-serif;
+  font-family: "Cairo", sans-serif;
   font-size: 2rem;
 }
 
@@ -526,7 +524,7 @@ img {
   margin-bottom: 14px;
   padding: 8px 12px;
   color: var(--blue);
-  font-family: "Manrope", sans-serif;
+  font-family: "Cairo", sans-serif;
   font-size: 0.85rem;
   font-weight: 800;
   background: rgba(38, 67, 167, 0.08);
@@ -584,7 +582,7 @@ img {
 
 .mosaic-card span {
   margin-bottom: 10px;
-  font-family: "Manrope", sans-serif;
+  font-family: "Cairo", sans-serif;
   font-weight: 800;
 }
 
@@ -669,7 +667,7 @@ img {
 
 .contact-panel article a {
   color: var(--blue);
-  font-family: "Manrope", sans-serif;
+  font-family: "Cairo", sans-serif;
   font-weight: 800;
 }
 
@@ -722,7 +720,7 @@ img {
 
 .site-footer span {
   color: var(--muted);
-  font-family: "Manrope", sans-serif;
+  font-family: "Cairo", sans-serif;
   font-size: 0.92rem;
 }
 
